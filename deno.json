@@ -1,0 +1,7 @@
+{
+    "tasks": {
+        "build:web": "cd web-panel && deno run -A npm:astro build",
+        "dev:web": "cd web-panel && deno run -A npm:astro dev",
+        "start": "deno task build:web && deno run --allow-run --allow-net server.ts"
+    }
+}
